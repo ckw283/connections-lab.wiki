@@ -15,7 +15,7 @@ Following the video, I added an error catch to catch any errors I might have whi
 ![IMG_3781](https://github.com/ckw283/connections-lab/assets/143620691/7737fc1e-f81d-4569-b694-095678c993aa)
 
 I added a style sheet and changed the background color to make sure it was connected properly. 
-Looking at my wireframe, I tried dividing it into sections that made sense and coding from there in HTML. I had a lot of trouble lining things up with flex and display so decided to just get everything out on HTML and then deal with it later. 
+Looking at my wireframe, I tried dividing it into sections that made sense and coding from there in HTML. I had a lot of trouble lining things up with flex and display so decided to just get everything out on HTML and then deal with it later. When I had everything in HTML, I played around a bit with the styles and alignment. I'm honestly not sure exactly what I did but I kept playing around with it until it was something I was satisfied with.
 
 I took a break from VS Code to draw the remote controller in p5.js.
 
