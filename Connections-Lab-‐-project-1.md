@@ -18,3 +18,6 @@ I added a style sheet and changed the background color to make sure it was conne
 Looking at my wireframe, I tried dividing it into sections that made sense and coding from there in HTML. I had a lot of trouble lining things up with flex and display so decided to just get everything out on HTML and then deal with it later. 
 
 I took a break from VS Code to draw the remote controller in p5.js.
+
+I created a button to "change channels" while I didn't know how to put my sketch into VS Code. I used the same method I did with my project last week with the Smiskis by replacing the image upon Event Listener button click. This time, I added an if statement so it would toggle back and forth between the two options. 
+I did the same for a power button. I wanted to make the screen all black upon click and if it was already black, it would go back to turn on. At first this wasn't working and I found out it was because I was using "#000000" to change the color but javascript was not recognizing that so I changed to "RGB(0, 0, 0)" and it worked. I also had to set the background image to none, since if I didn't then the image would override the black background.
