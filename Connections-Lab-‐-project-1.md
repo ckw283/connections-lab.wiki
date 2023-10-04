@@ -1,5 +1,8 @@
 note - apologies for how disjointed and nonlinear this documentation is, I was writing as I went and my process was very all over the place
 
+code - https://github.com/ckw283/connections-lab/blob/main/project1/index.html
+project - https://ckw283.github.io/connections-lab/project1/
+
 For Project 1, my idea was to create a data set of non-men Cartoon Network animated show solo creators. The dataset didn't seem to exist when I searched online so I went into the Cartoon Network wiki website as well as Wikipedia. At first I was going to do all non-men creators, but since I was inspired by Rebecca Sugar who was the first solo non-man creator, I decided to do only solo creators (I saw some had partnered with their male husbands to create the shows). This seemed to be quite a small list: just Rebecca Sugar and Julia Pott. 
 
 I had two wireframe ideas but I really liked having it look like a television with a remote control and a channel guide to browse. 
